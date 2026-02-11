@@ -1,0 +1,3 @@
+﻿origin	https://github.com/touringplaces-hash/touring-places-redux.git (fetch)
+origin	https://github.com/touringplaces-hash/touring-places-redux.git (push)
+
